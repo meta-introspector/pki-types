@@ -15,7 +15,7 @@ path = ".."
 features = ["std"]
 
 # Prevent this from interfering with workspaces
-[workspace]
+#[workspace]
 members = ["."]
 
 [profile.release]
